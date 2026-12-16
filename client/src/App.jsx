@@ -125,12 +125,12 @@ function App() {
       <div className="py-8 flex flex-col items-center gap-8">
         <AddBookForm onAdd={addBook} />
         {error && (
-          <div className="bg-red-100 text-red-700 px-4 py-2 rounded w-full max-w-xs">
+          <div role="alert" className="bg-red-100 text-red-700 px-4 py-2 rounded w-full max-w-xs">
             {error}
           </div>
         )}
         {successMessage && (
-          <div className="bg-green-100 text-green-700 px-4 py-2 rounded flex items-center gap-3 w-full max-w-xs">
+          <div role="status" className="bg-green-100 text-green-700 px-4 py-2 rounded flex items-center gap-3 w-full max-w-xs">
             <span>{successMessage}</span>
           </div>
         )}
