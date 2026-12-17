@@ -100,9 +100,11 @@ function App() {
   return (
     <div className="min-h-screen bg-gray-50">
       <header className="sticky top-0 z-10 bg-white shadow flex items-center justify-between px-8 py-6">
-        <a href="/" className="text-blue-500 text-2xl font-bold">
-          Book App
-        </a>
+        <h1>
+          <a href="/" className="text-blue-500 text-2xl font-bold">
+            Book App
+          </a>
+        </h1>
         {user ? (
           <div className="flex items-center gap-3">
             <span className="text-blue-600 font-semibold">
