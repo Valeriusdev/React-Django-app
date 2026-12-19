@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { GoogleLogin } from "@react-oauth/google";
 import BookCard from "./BookCard";
 import AddBookForm from "./AddBookForm";
+import ErrorMessage from "./ErrorMessage";
 import * as booksApi from "./api/books";
 
 function App() {
@@ -126,11 +127,7 @@ function App() {
       </header>
       <div className="py-8 flex flex-col items-center gap-8">
         <AddBookForm onAdd={addBook} />
-        {error && (
-          <div role="alert" className="bg-red-100 text-red-700 px-4 py-2 rounded w-full max-w-xs">
-            {error}
-          </div>
-        )}
+        <ErrorMessage message={error} />
         {successMessage && (
           <div role="status" className="bg-green-100 text-green-700 px-4 py-2 rounded flex items-center gap-3 w-full max-w-xs">
             <span>{successMessage}</span>
