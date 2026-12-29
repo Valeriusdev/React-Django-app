@@ -3,6 +3,7 @@ import { GoogleLogin } from "@react-oauth/google";
 import BookCard from "./BookCard";
 import AddBookForm from "./AddBookForm";
 import ErrorMessage from "./ErrorMessage";
+import Footer from "./Footer";
 import * as booksApi from "./api/books";
 
 function App() {
@@ -99,7 +100,7 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 flex flex-col">
       <header className="sticky top-0 z-10 bg-white shadow flex items-center justify-between px-8 py-6">
         <h1>
           <a href="/" className="text-blue-500 text-2xl font-bold">
@@ -125,7 +126,7 @@ function App() {
           />
         )}
       </header>
-      <div className="py-8 flex flex-col items-center gap-8">
+      <div className="py-8 flex flex-1 flex-col items-center gap-8">
         <AddBookForm onAdd={addBook} />
         <ErrorMessage message={error} />
         {successMessage && (
@@ -159,6 +160,7 @@ function App() {
           )}
         </div>
       </div>
+      <Footer />
     </div>
   );
 }
