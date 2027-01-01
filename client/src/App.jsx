@@ -103,7 +103,7 @@ function App() {
     <div className="min-h-screen bg-gray-50 flex flex-col">
       <header className="sticky top-0 z-10 bg-white shadow flex items-center justify-between px-8 py-6">
         <h1>
-          <a href="/" className="text-blue-500 text-2xl font-bold">
+          <a href="/" className="text-blue-400 text-2xl font-bold">
             Book App
           </a>
         </h1>
